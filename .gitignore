@@ -1,0 +1,27 @@
+## Build outputs
+[Db]in/
+[Oo]bj/
+
+## IDE and editor temp files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Mono Auto Generated Files
+mono_crash.*
+
+## Nested submodules
+**/bin/
+**/obj/

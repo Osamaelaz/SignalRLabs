@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4 text-primary">Welcome to Department Management</h1>
+    <p class="lead">A Code-First ASP.NET Core application demonstrating real-time updates using SignalR.</p>
+    <hr class="my-4" />
+    <div class="d-flex justify-content-center gap-3">
+        <a asp-action="DisplayDepartment" class="btn btn-primary btn-lg">View Departments</a>
+        <a asp-action="AddDepartment" class="btn btn-success btn-lg">Add New Department</a>
+    </div>
+</div>
